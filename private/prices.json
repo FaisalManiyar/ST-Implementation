@@ -1,0 +1,132 @@
+{
+  "foundation": {
+    "name": "Foundation & Administration",
+    "usd": 450,
+    "type": "module"
+  },
+  "communications": {
+    "name": "Communications",
+    "usd": 650,
+    "type": "module"
+  },
+  "scheduling": {
+    "name": "Scheduling & Dispatch",
+    "usd": 750,
+    "type": "module"
+  },
+  "pricebook": {
+    "name": "Pricebook Implementation",
+    "usd": 1200,
+    "type": "module"
+  },
+  "accounting": {
+    "name": "Accounting",
+    "usd": 950,
+    "type": "module"
+  },
+  "purchasing": {
+    "name": "Purchasing & Inventory",
+    "usd": 850,
+    "type": "module"
+  },
+  "marketing": {
+    "name": "Marketing",
+    "usd": 850,
+    "type": "module"
+  },
+  "reporting": {
+    "name": "Reporting & Analytics",
+    "usd": 650,
+    "type": "module"
+  },
+  "webscheduler": {
+    "name": "Web Scheduler setup",
+    "usd": 250,
+    "type": "addon"
+  },
+  "schedulerpro": {
+    "name": "Scheduling Pro modification",
+    "usd": 175,
+    "type": "addon"
+  },
+  "membership": {
+    "name": "Membership plan configuration",
+    "usd": 225,
+    "type": "addon"
+  },
+  "alerts": {
+    "name": "Chat notification / alert setup",
+    "usd": 85,
+    "type": "addon"
+  },
+  "marketingintegration": {
+    "name": "Supported marketing integration",
+    "usd": 300,
+    "type": "addon"
+  },
+  "tracking": {
+    "name": "Tracking number mapping",
+    "usd": 95,
+    "type": "addon"
+  },
+  "report": {
+    "name": "Custom report",
+    "usd": 175,
+    "type": "addon"
+  },
+  "form": {
+    "name": "Field form configuration",
+    "usd": 125,
+    "type": "addon"
+  },
+  "priceupdate": {
+    "name": "Pricebook item updates",
+    "usd": 120,
+    "type": "addon"
+  },
+  "user": {
+    "name": "User / role adjustments",
+    "usd": 75,
+    "type": "addon"
+  },
+  "template": {
+    "name": "Customer notification template",
+    "usd": 85,
+    "type": "addon"
+  },
+  "training": {
+    "name": "Additional training session",
+    "usd": 175,
+    "type": "addon"
+  },
+  "autonotify": {
+    "name": "Workflow alert automation",
+    "usd": 180,
+    "type": "addon"
+  },
+  "automembership": {
+    "name": "Membership notification automation",
+    "usd": 225,
+    "type": "addon"
+  },
+  "autoreview": {
+    "name": "Supported review-request automation",
+    "usd": 240,
+    "type": "addon"
+  },
+  "autofollow": {
+    "name": "Supported follow-up automation",
+    "usd": 275,
+    "type": "addon"
+  },
+  "listings": {
+    "name": "Marketing Pro listings configuration",
+    "usd": 260,
+    "type": "addon"
+  },
+  "reputation": {
+    "name": "Reputation auto-response rules (approved)",
+    "usd": 225,
+    "type": "addon"
+  }
+}

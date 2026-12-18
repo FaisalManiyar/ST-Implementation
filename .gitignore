@@ -1,0 +1,7 @@
+# Never commit local customer records or secrets.
+private/*.sqlite3
+private/*.sqlite3-*
+.env
+.env.*
+__pycache__/
+*.pyc

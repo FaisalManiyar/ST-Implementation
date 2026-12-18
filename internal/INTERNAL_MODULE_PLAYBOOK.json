@@ -1,0 +1,761 @@
+[
+  {
+    "id": "FA",
+    "title": "Foundation & Administration",
+    "objective": "Create and verify the administrative backbone used by every other purchased module.",
+    "prerequisites": [
+      "Client sponsor and ServiceTitan admin authorize named access",
+      "Approved location/BU chart and service list",
+      "Feature/licence inventory and a test employee profile"
+    ],
+    "deliverables": [
+      "Approved organization and business-unit map",
+      "Configured roles and selected job types",
+      "Settings register, access test evidence, owner SOP"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Tenant & locations",
+        "action": "Confirm tenant identity, location records, trade/division structure, active subscriptions, and business goals. Record differences; do not alter records during diagnosis.",
+        "evidence": "Screenshots, tenant settings inventory",
+        "acceptance": "Sponsor confirms baseline and location count."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "BUs & job types",
+        "action": "Export/list business units, job types, campaigns where relevant; identify inactive, duplicate or ambiguous mappings.",
+        "evidence": "BU/job-type matrix",
+        "acceptance": "All active workflows map to an approved BU/job type."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Users & roles",
+        "action": "List active administrators, office users, technicians, permission groups, inactive accounts and integration users without copying secrets.",
+        "evidence": "Permission review sheet",
+        "acceptance": "Access review approved by account admin."
+      },
+      {
+        "stage": "Plan",
+        "area": "Approved architecture",
+        "action": "Draft hierarchy for locations, BUs, trades, job types, personnel and responsibility owners. Record existing shared dependencies.",
+        "evidence": "Approval-ready mapping",
+        "acceptance": "Sponsor approves map before edits."
+      },
+      {
+        "stage": "Configure",
+        "area": "Company settings",
+        "action": "Apply approved business identity, contact details, hours, service area and other available core settings.",
+        "evidence": "Change log before/after",
+        "acceptance": "Settings match approved source data."
+      },
+      {
+        "stage": "Configure",
+        "area": "Business units",
+        "action": "Add/edit approved BU metadata and relationships; preserve reporting history; avoid uncontrolled renames.",
+        "evidence": "BU change list",
+        "acceptance": "BU assignments validated in sample job."
+      },
+      {
+        "stage": "Configure",
+        "area": "Job types",
+        "action": "Configure selected job types, duration/classification/BU mapping where supported; record exclusions.",
+        "evidence": "Job-type mapping table",
+        "acceptance": "Sample booking creates correct job classification."
+      },
+      {
+        "stage": "Configure",
+        "area": "User access",
+        "action": "Create/adjust named users/role groups under least privilege; require client authorization for privileged access.",
+        "evidence": "User permission matrix",
+        "acceptance": "Role tests show expected actions and denied actions."
+      },
+      {
+        "stage": "Configure",
+        "area": "Reference metadata",
+        "action": "Configure approved tags, custom fields and settings used by purchased modules; prevent duplicate labels.",
+        "evidence": "Tag & field register",
+        "acceptance": "Values appear in intended workflows."
+      },
+      {
+        "stage": "Validate",
+        "area": "Cross-workflow tests",
+        "action": "Run office, dispatch and technician sample flows; verify no inaccessible job, category or BU.",
+        "evidence": "Test screenshots and defect list",
+        "acceptance": "Critical tests pass; open defects assigned."
+      },
+      {
+        "stage": "Handover",
+        "area": "Administrative SOP",
+        "action": "Document owner controls, user join/leave procedure, change log, training and acceptance.",
+        "evidence": "Signed SOP & signoff",
+        "acceptance": "Admin owner can repeat routine changes."
+      }
+    ],
+    "tests": [
+      "Test office login with least-privileged role",
+      "Create sample booking into correct BU/job type",
+      "Technician sees only approved workflow and permissions",
+      "Check all location labels and hour settings"
+    ],
+    "critical": "Unauthorized permissions, inconsistent BU structure or job-type attribution can invalidate later modules."
+  },
+  {
+    "id": "CO",
+    "title": "Communications",
+    "objective": "Configure call, booking and chat technology settings; no outsourced answering or emergency support.",
+    "prerequisites": [
+      "Customer authorizes use of phone numbers and campaign names",
+      "Supported booking/chat products and permissions verified",
+      "Business hours, staff/notifications and primary workflows supplied"
+    ],
+    "deliverables": [
+      "Number/campaign mapping",
+      "Booking and chat notification configuration",
+      "Test-call, test-booking and alert evidence"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Channels & licences",
+        "action": "List available calling, booking and chat features and whether each is included in customer subscription.",
+        "evidence": "Entitlement and channel inventory",
+        "acceptance": "Only available channels added to scope."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Call numbers",
+        "action": "Record active numbers, attribution source, campaign linkage, routing destinations and owner, without changing carrier settings.",
+        "evidence": "Number-to-campaign table",
+        "acceptance": "No unexplained duplicate/unassigned numbers."
+      },
+      {
+        "stage": "Plan",
+        "area": "Contact center rules",
+        "action": "Obtain written business-hours, holidays, escalation destinations and client approval.",
+        "evidence": "Approved routing design",
+        "acceptance": "Client validates recipient and coverage."
+      },
+      {
+        "stage": "Configure",
+        "area": "Campaign numbers",
+        "action": "Apply approved number-to-campaign mapping and supported routing configurations.",
+        "evidence": "Before/after number list",
+        "acceptance": "Test call displays expected campaign."
+      },
+      {
+        "stage": "Configure",
+        "area": "Call categories",
+        "action": "Configure supported classifications, call outcomes or notifications only within enabled features.",
+        "evidence": "Classification register",
+        "acceptance": "Sample classified call appears in reporting."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Booking entry points",
+        "action": "Record website scheduler/webform sources, whether submission becomes lead or confirmed appointment, and required fields.",
+        "evidence": "Booking flow diagram",
+        "acceptance": "Client approves lead-versus-booking behavior."
+      },
+      {
+        "stage": "Configure",
+        "area": "Booking settings",
+        "action": "Configure selected job-type associations, eligibility, hours, confirmations, and supported customer messages.",
+        "evidence": "Configuration screenshots",
+        "acceptance": "Valid booking test stores correct data."
+      },
+      {
+        "stage": "Configure",
+        "area": "Chat alerts only",
+        "action": "Configure user access, notification recipients, alert preferences and basic supported chat settings.",
+        "evidence": "Chat alert matrix",
+        "acceptance": "Authorized tester receives expected alert."
+      },
+      {
+        "stage": "Validate",
+        "area": "End-to-end tests",
+        "action": "Test normal call, missed call classification where available, online booking, invalid booking and chat notification.",
+        "evidence": "Test log (date, input, expected, actual)",
+        "acceptance": "Expected destination and status confirmed."
+      },
+      {
+        "stage": "Handover",
+        "area": "Customer communications SOP",
+        "action": "Deliver configuration summary and responsible team contacts; explicitly exclude operational call/chat handling.",
+        "evidence": "Signed communication settings pack",
+        "acceptance": "Customer team accepts responsibility for live handling."
+      }
+    ],
+    "tests": [
+      "Tracking number attributed to correct marketing campaign",
+      "Valid booking stored as expected lead or appointment",
+      "Booking confirmations contain accurate details",
+      "Chat notification reaches expected authorized users"
+    ],
+    "critical": "Misrouted customer calls or incorrect booked-job status are high impact; obtain sign-off before live changes."
+  },
+  {
+    "id": "SD",
+    "title": "Scheduling & Dispatch",
+    "objective": "Map technician resources and supported scheduling/dispatch configuration to agreed operating capacity.",
+    "prerequisites": [
+      "Approved technician roster and BU/skill map",
+      "Hours, arrival windows, zones and job durations from dispatch manager",
+      "Access to representative test dispatch scenarios"
+    ],
+    "deliverables": [
+      "Capacity and zone map",
+      "Configured technician assignments and scheduling rules",
+      "Normal and exception scenario test evidence"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Current scheduling",
+        "action": "Review current schedule, open appointment categories, capacity settings, cancellations and overtime patterns.",
+        "evidence": "Schedule samples / pain-point notes",
+        "acceptance": "Dispatcher approves baseline."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Roster & skills",
+        "action": "Review technicians, skills, assigned BUs, availability, shifts and non-job events.",
+        "evidence": "Technician matrix",
+        "acceptance": "Rosters and skills confirmed by operations."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Zones",
+        "action": "List existing zones, eligible service locations and geographic or distance exceptions.",
+        "evidence": "Zone map",
+        "acceptance": "Zones are approved by dispatch manager."
+      },
+      {
+        "stage": "Plan",
+        "area": "Capacity rules",
+        "action": "Agree daily and per-window capacities, job duration assumptions, travel/arrival and lead-time rules.",
+        "evidence": "Scheduling rules document",
+        "acceptance": "No conflicting capacities or unsupported service windows."
+      },
+      {
+        "stage": "Configure",
+        "area": "Technician settings",
+        "action": "Apply approved working hours, shifts, skills and eligibility, using staged edits.",
+        "evidence": "Configuration log",
+        "acceptance": "Technician is available only for agreed shifts/jobs."
+      },
+      {
+        "stage": "Configure",
+        "area": "Job durations",
+        "action": "Apply approved estimates for job type durations and time windows where supported.",
+        "evidence": "Job-type duration table",
+        "acceptance": "Test appointments consume correct capacity."
+      },
+      {
+        "stage": "Configure",
+        "area": "Zones & assignments",
+        "action": "Set approved zones/BU restrictions and supported dispatch rules.",
+        "evidence": "Zone and technician screenshots",
+        "acceptance": "Out-of-zone job does not silently book."
+      },
+      {
+        "stage": "Validate",
+        "area": "Booking/dispatch cases",
+        "action": "Test regular service, unavailable technician, holiday, emergency classification (configuration only), cancelled/rebooked job.",
+        "evidence": "Scenario ledger",
+        "acceptance": "No double booking or incorrect assignment in scoped cases."
+      },
+      {
+        "stage": "Validate",
+        "area": "Dispatcher review",
+        "action": "Run a short real-world simulation with dispatcher and office owners.",
+        "evidence": "Client validation comments",
+        "acceptance": "Critical exceptions resolved or accepted in writing."
+      },
+      {
+        "stage": "Handover",
+        "area": "Dispatch SOP",
+        "action": "Document who changes capacity, overrides, technician eligibility, and escalation responsibility.",
+        "evidence": "Signed dispatch playbook",
+        "acceptance": "Operations owner can maintain routine schedules."
+      }
+    ],
+    "tests": [
+      "Normal job offered correct time slot",
+      "Unavailable technician is excluded",
+      "Cancellation releases capacity correctly",
+      "Correct BU and technician are shown to dispatcher"
+    ],
+    "critical": "Wrong availability can create customer commitments that cannot be met; test with production-like cases."
+  },
+  {
+    "id": "PB",
+    "title": "Pricebook Implementation",
+    "objective": "Create a reliable item architecture with approved pricing and demonstrable field visibility.",
+    "prerequisites": [
+      "Item file and category design approved",
+      "Controller approves finance, taxes and GL mapping decisions",
+      "Representative technician, membership and estimate test accounts"
+    ],
+    "deliverables": [
+      "Approved category structure, cleaned scoped items",
+      "Validated cost/selling price and mapping evidence",
+      "Pricebook owner SOP and test estimates"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Backup",
+        "action": "Export existing pricebook where supported; record date, counts, categories, source and rollback approach.",
+        "evidence": "Versioned export & row counts",
+        "acceptance": "Backup accepted by client admin."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Item master",
+        "action": "Audit categories, subcategories, duplicate/inactive services, materials, equipment and missing descriptions.",
+        "evidence": "Exception register",
+        "acceptance": "Data cleanup list approved."
+      },
+      {
+        "stage": "Plan",
+        "area": "Category architecture",
+        "action": "Approve trade/BU/category design, mobile category visibility and item naming pattern.",
+        "evidence": "Signed category map",
+        "acceptance": "Representative service located in correct category."
+      },
+      {
+        "stage": "Plan",
+        "area": "Price approval",
+        "action": "Collect approved cost, labor, pricing, discounts, memberships, tax and GL mapping from authorized owners.",
+        "evidence": "Signed pricing source",
+        "acceptance": "No item changes without price owner approval."
+      },
+      {
+        "stage": "Configure",
+        "area": "Category & codes",
+        "action": "Create/update agreed categories and item labels; stage batches instead of broad uncontrolled edits.",
+        "evidence": "Change log / sample import report",
+        "acceptance": "No new duplicates; correct hierarchy."
+      },
+      {
+        "stage": "Configure",
+        "area": "Services",
+        "action": "Configure sampled services, labor attributes, linked materials/equipment, descriptions and customer presentation.",
+        "evidence": "Service sample records",
+        "acceptance": "Estimate line displays correct approved data."
+      },
+      {
+        "stage": "Configure",
+        "area": "Materials & equipment",
+        "action": "Apply approved item names, vendor cost/classification and relationships; reconcile eligible inventory effects separately.",
+        "evidence": "Item change register",
+        "acceptance": "Linked items and quantities correct."
+      },
+      {
+        "stage": "Configure",
+        "area": "Pricing",
+        "action": "Apply approved member and nonmember pricing, dynamic rules if licensed, and applicable fees/mappings.",
+        "evidence": "Price comparison test",
+        "acceptance": "Calculated totals match written policy."
+      },
+      {
+        "stage": "Validate",
+        "area": "Mobile & accounting",
+        "action": "Test category visibility by assigned BU, estimate creation, invoice, taxes and accounting export samples.",
+        "evidence": "Role screenshots, test documents",
+        "acceptance": "All critical test values reconcile."
+      },
+      {
+        "stage": "Handover",
+        "area": "Change control",
+        "action": "Give update procedures, import safeguards and exception ownership; obtain sign-off.",
+        "evidence": "Pricebook admin guide and signoff",
+        "acceptance": "Client can approve future price edits safely."
+      }
+    ],
+    "tests": [
+      "Sample service appears on correct technician mobile view",
+      "Member/nonmember quote uses approved price",
+      "Linked material quantity appears on estimate",
+      "Invoice/export totals match approved sample"
+    ],
+    "critical": "Pricebook changes affect selling prices, customer invoices and financial reports; never make unsanctioned bulk edits."
+  },
+  {
+    "id": "AC",
+    "title": "Accounting",
+    "objective": "Configure supported ServiceTitan accounting settings from client-approved finance policies.",
+    "prerequisites": [
+      "Client accountant/controller approves policies and account map",
+      "Access to safe test invoices/payments and accounting export environment",
+      "Accounting package and integration eligibility verified"
+    ],
+    "deliverables": [
+      "Controller-approved mapping workbook",
+      "Configured supported accounting links and export controls",
+      "Sample reconciliation and finance sign-off"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Entity & system",
+        "action": "Record legal entities, locations, accounting platform, current integration method and close process.",
+        "evidence": "Finance architecture sketch",
+        "acceptance": "Controller approves integration scope."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Chart & mappings",
+        "action": "Compare chart-of-accounts, revenue, COGS, payment, tax and BU mappings for completeness.",
+        "evidence": "GL mapping exception register",
+        "acceptance": "Every tested transaction type has an approved account."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Data quality",
+        "action": "Review unexported/failed transactions, duplicate entries, payment type mismatches and open exceptions.",
+        "evidence": "Exception baseline",
+        "acceptance": "Finance owner signs baseline."
+      },
+      {
+        "stage": "Plan",
+        "area": "Approval workbook",
+        "action": "Capture exact legal/entity, sales-tax, GL, deposit/refund, inventory and payment mapping decisions.",
+        "evidence": "Signed mapping workbook",
+        "acceptance": "No unsupported accounting judgment by implementation team."
+      },
+      {
+        "stage": "Configure",
+        "area": "Account settings",
+        "action": "Apply approved settings and integration configuration without past-period bulk changes.",
+        "evidence": "Change log/screenshots",
+        "acceptance": "New sample documents reference correct accounts."
+      },
+      {
+        "stage": "Configure",
+        "area": "Payment/refunds",
+        "action": "Apply authorized payment method and refund/credit configurations where supported.",
+        "evidence": "Payment type register",
+        "acceptance": "Test credit/refund sample maps correctly."
+      },
+      {
+        "stage": "Configure",
+        "area": "Export rules",
+        "action": "Enable/test agreed export mode and connection; track exclusions and manual steps.",
+        "evidence": "Export job and logs",
+        "acceptance": "Sample batch exports without duplicate postings."
+      },
+      {
+        "stage": "Validate",
+        "area": "Reconcile",
+        "action": "Compare selected invoices, credits, payments, tax and COGS amounts between systems.",
+        "evidence": "Reconciliation worksheet",
+        "acceptance": "Controller approves zero unexplained difference."
+      },
+      {
+        "stage": "Validate",
+        "area": "Failure handling",
+        "action": "Test or review common errors: rejected account, duplicate export, missing mapping, refund reversal.",
+        "evidence": "Exception process SOP",
+        "acceptance": "Finance owner can triage without silent loss."
+      },
+      {
+        "stage": "Handover",
+        "area": "Finance operations",
+        "action": "Document month-end controls, backup, approver, exception owner and sign-off.",
+        "evidence": "Signed close checklist",
+        "acceptance": "Finance owner accepts accounting configuration."
+      }
+    ],
+    "tests": [
+      "Sample invoice matches GL revenue mapping",
+      "Refund and payment reports reconcile",
+      "Export batch has no duplicate records",
+      "All unresolved differences assigned to finance owner"
+    ],
+    "critical": "All tax/accounting interpretations belong to the licensed client finance advisor, not Implementation Studio."
+  },
+  {
+    "id": "PI",
+    "title": "Purchasing & Inventory",
+    "objective": "Configure approved purchasing and physical-stock workflows so purchase orders and inventory movement can be traced.",
+    "prerequisites": [
+      "Inventory scope: warehouse/truck locations, vendors, stock policy and valuation",
+      "Client inventory owner approves opening balances",
+      "Pricebook material identifiers mapped"
+    ],
+    "deliverables": [
+      "Vendor and PO approval matrix",
+      "Warehouse/truck location setup and receiving workflow",
+      "PO-to-receipt / transfer / adjustment test evidence"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Vendor master",
+        "action": "Review active and duplicate vendors, addresses, references, supply catalog links and integration eligibility.",
+        "evidence": "Vendor exception list",
+        "acceptance": "Client approves vendor normalization."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Stock model",
+        "action": "Identify warehouse/truck locations, inventory vs non-inventory items and negative/on-hand balances.",
+        "evidence": "Stock location baseline",
+        "acceptance": "Inventory owner approves inventory scope."
+      },
+      {
+        "stage": "Plan",
+        "area": "Approval policy",
+        "action": "Define who can create, approve, place, receive, cancel and reconcile purchase orders.",
+        "evidence": "PO permission/authorization matrix",
+        "acceptance": "Approvers documented before go-live."
+      },
+      {
+        "stage": "Configure",
+        "area": "Locations & vendors",
+        "action": "Create/update approved vendors, stock locations and supported technician truck settings.",
+        "evidence": "Change register",
+        "acceptance": "Item visible in correct stock location."
+      },
+      {
+        "stage": "Configure",
+        "area": "PO templates",
+        "action": "Set agreed PO types, fields, permissions, tax/freight and job association rules where supported.",
+        "evidence": "PO samples",
+        "acceptance": "Authorized user can create correct scoped PO."
+      },
+      {
+        "stage": "Configure",
+        "area": "Inventory items",
+        "action": "Classify materials and approved stocking/replenishment relationships; validate initial balances separately.",
+        "evidence": "Item setup sheet",
+        "acceptance": "Item movement behaves as owner expects."
+      },
+      {
+        "stage": "Validate",
+        "area": "Purchase -> receive",
+        "action": "Test job-linked and stock replenishment POs, receiving, partial receipts and vendor invoice handoff.",
+        "evidence": "Test PO/receipt chain",
+        "acceptance": "Quantities and cost flow match test expectation."
+      },
+      {
+        "stage": "Validate",
+        "area": "Transfers/returns",
+        "action": "Test warehouse-to-truck transfers, returns and adjustments in scoped scenarios.",
+        "evidence": "Transfer/return audit log",
+        "acceptance": "Stock quantities reconcile after movement."
+      },
+      {
+        "stage": "Validate",
+        "area": "Accounting touchpoint",
+        "action": "Review inventory/expense reporting effects with finance owner.",
+        "evidence": "Controller sign-off",
+        "acceptance": "Sample cost posting accepted."
+      },
+      {
+        "stage": "Handover",
+        "area": "Inventory SOP",
+        "action": "Provide PO exception log, periodic counts, adjustment authority and receiving guide.",
+        "evidence": "Signed owner procedures",
+        "acceptance": "Stock owner can maintain ongoing work."
+      }
+    ],
+    "tests": [
+      "PO links to approved vendor and job/warehouse",
+      "Partial receipt updates open quantity",
+      "Truck stock transfer records correct source/destination",
+      "Adjustment does not bypass approval"
+    ],
+    "critical": "Incorrect opening balances or valuation have financial consequences; require finance/inventory owner approval."
+  },
+  {
+    "id": "MK",
+    "title": "Marketing",
+    "objective": "Implement measurable campaign attribution and supported Marketing Pro / Reputation configuration.",
+    "prerequisites": [
+      "Campaign taxonomy and marketing owner",
+      "Licensed features for Ads/Reputation/Marketing Pro where required",
+      "Approved ad account credentials via authorized vendor connection, never copied into files"
+    ],
+    "deliverables": [
+      "Campaign taxonomy and number/source mapping",
+      "Eligible marketing and reputation configurations",
+      "Lead/job/revenue attribution validation dashboard"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Campaign inventory",
+        "action": "Review campaigns, names, source classification, duplicates, default/unassigned cases and prior reports.",
+        "evidence": "Campaign baseline export",
+        "acceptance": "Marketing owner validates source-of-truth naming."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Attribution chain",
+        "action": "Trace a representative enquiry from phone/web/ads to lead, booking, job and revenue.",
+        "evidence": "Attribution flow map",
+        "acceptance": "Known and unknown attribution explicitly identified."
+      },
+      {
+        "stage": "Plan",
+        "area": "KPI definitions",
+        "action": "Approve calls, unique calls, booked jobs, ran jobs, sold jobs, completed revenue and cost metric denominators.",
+        "evidence": "Signed KPI dictionary",
+        "acceptance": "No incompatible denominators on dashboard."
+      },
+      {
+        "stage": "Configure",
+        "area": "Campaigns",
+        "action": "Create/adjust approved campaign hierarchy, tracking number mapping and source defaults.",
+        "evidence": "Campaign/source mapping table",
+        "acceptance": "Test lead attributed to intended campaign."
+      },
+      {
+        "stage": "Configure",
+        "area": "Platform integrations",
+        "action": "Connect supported Google/Meta/analytics/webform integrations only where licensed and authorized.",
+        "evidence": "Connection/test log",
+        "acceptance": "Inbound test demonstrates mapped attribution."
+      },
+      {
+        "stage": "Configure",
+        "area": "Marketing Pro",
+        "action": "Configure approved email/SMS audience, template and follow-up workflow where client licensed; respect opt-out/consent.",
+        "evidence": "Template & targeting approval",
+        "acceptance": "Test sends go only to approved test recipients."
+      },
+      {
+        "stage": "Configure",
+        "area": "Reputation",
+        "action": "Configure eligible listings, review requests, response notifications and rating-specific rules where licensed.",
+        "evidence": "Reputation setup screenshots",
+        "acceptance": "Review path runs for agreed test case."
+      },
+      {
+        "stage": "Plan",
+        "area": "Review governance",
+        "action": "For public auto-responses, confirm approval process and exclude sensitive/negative complaints from unattended publishing when appropriate.",
+        "evidence": "Written review response policy",
+        "acceptance": "Owner accepts moderation rules."
+      },
+      {
+        "stage": "Validate",
+        "area": "Performance",
+        "action": "Reconcile campaign cost, booked/completed job and attributed revenue samples; flag attribution gaps.",
+        "evidence": "Validation report",
+        "acceptance": "Sample reporting ties to agreed definitions."
+      },
+      {
+        "stage": "Handover",
+        "area": "Marketing SOP",
+        "action": "Hand over taxonomy, dashboard owner, credential-rotation responsibilities and campaign QA checklist.",
+        "evidence": "Signed marketing control sheet",
+        "acceptance": "Marketing owner can maintain routine changes."
+      }
+    ],
+    "tests": [
+      "Paid and organic leads show intended campaign IDs",
+      "Customer opt-out/consent rules respected",
+      "Review response automation limited to approved use",
+      "Dashboard denominators and source data reconcile"
+    ],
+    "critical": "Licenced feature gates, marketing consent law, inaccurate revenue attribution and automated review risks must be checked."
+  },
+  {
+    "id": "RA",
+    "title": "Reporting & Analytics",
+    "objective": "Create reports and dashboards that managers can reproduce and reconcile.",
+    "prerequisites": [
+      "Approved business goals, responsible data owners, available report permissions",
+      "KPI glossary and time-zone/reporting period decisions",
+      "Representative jobs/invoices/campaigns/memberships for reconciliation"
+    ],
+    "deliverables": [
+      "Signed KPI dictionary",
+      "Configured reports/dashboard within scope",
+      "Reconciliation pack, schedule & manager training"
+    ],
+    "steps": [
+      {
+        "stage": "Evaluate",
+        "area": "Report inventory",
+        "action": "List available custom/prebuilt reports, dashboards, filters, owners and duplicate views.",
+        "evidence": "Report register",
+        "acceptance": "Sponsor accepts baseline and priority."
+      },
+      {
+        "stage": "Plan",
+        "area": "Metric definitions",
+        "action": "Define exact numerator/denominator, job state, membership status, date field, revenue type and reporting time zone.",
+        "evidence": "KPI definition sheet",
+        "acceptance": "Every report shows comparable definition."
+      },
+      {
+        "stage": "Evaluate",
+        "area": "Source quality",
+        "action": "Identify missing campaigns, incomplete job states, unposted invoices, duplicate records and conflicting sources.",
+        "evidence": "Data issue log",
+        "acceptance": "Critical data gaps disclosed."
+      },
+      {
+        "stage": "Configure",
+        "area": "Saved reports",
+        "action": "Build agreed reports with fixed fields, filters, date windows and access rights.",
+        "evidence": "Report screenshots/version numbers",
+        "acceptance": "Each output matches signed specification."
+      },
+      {
+        "stage": "Configure",
+        "area": "Dashboards",
+        "action": "Arrange selected KPIs for manager roles; test access and refresh expectations.",
+        "evidence": "Dashboard proof",
+        "acceptance": "Authorized roles can open accurate views."
+      },
+      {
+        "stage": "Validate",
+        "area": "Job reconciliation",
+        "action": "Match booked/ran/sold/completed counts with representative underlying job IDs.",
+        "evidence": "Job reconciliation worksheet",
+        "acceptance": "Differences explained and approved."
+      },
+      {
+        "stage": "Validate",
+        "area": "Revenue reconciliation",
+        "action": "Match completed revenue to defined invoice/adjustment population for selected period.",
+        "evidence": "Revenue reconciliation worksheet",
+        "acceptance": "No unexplained gap against reference sample."
+      },
+      {
+        "stage": "Validate",
+        "area": "Marketing/membership",
+        "action": "Test attribution and membership definition if those reports are included.",
+        "evidence": "Sample customer/member IDs",
+        "acceptance": "Time-bound definitions remain explicit."
+      },
+      {
+        "stage": "Configure",
+        "area": "Report schedule",
+        "action": "Set approved subscription/export cadence and owner where available.",
+        "evidence": "Delivery schedule",
+        "acceptance": "Recipient/role access confirmed."
+      },
+      {
+        "stage": "Handover",
+        "area": "Management adoption",
+        "action": "Train report owners to verify totals, change filters and document exceptions.",
+        "evidence": "Training record / SOP",
+        "acceptance": "Customer confirms report usability."
+      }
+    ],
+    "tests": [
+      "Correct field names, filter dates and reporting time zone",
+      "Booked/ran/sold jobs reconcile to underlying IDs",
+      "Revenue totals reconcile to agreed definition",
+      "Permissioned dashboard and scheduled outputs tested"
+    ],
+    "critical": "Report mismatches require data investigation before claims of performance or ROI."
+  }
+]

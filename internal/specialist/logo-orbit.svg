@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Implementation Orbit logo">
+<defs><linearGradient id="lg" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#20D5FF"/><stop offset=".46" stop-color="#A778FF"/><stop offset="1" stop-color="#D9B2FF"/></linearGradient><radialGradient id="planet" cx=".31" cy=".24" r=".88"><stop stop-color="#CDACFF"/><stop offset=".42" stop-color="#7A45DD"/><stop offset="1" stop-color="#1D1652"/></radialGradient></defs>
+<ellipse cx="60" cy="64" rx="54" ry="18" transform="rotate(-27 60 64)" fill="none" stroke="url(#lg)" stroke-width="5.5" opacity=".9"/>
+<circle cx="60" cy="60" r="32" fill="url(#planet)"/>
+<path d="M22 83C38 94 82 78 105 50" fill="none" stroke="url(#lg)" stroke-width="7" stroke-linecap="round"/>
+<circle cx="104" cy="49" r="3" fill="#E9D5FF"/></svg>
